@@ -1,0 +1,304 @@
+Dec 15 00:04:57 web01 sshd[44298]: Failed password for alice from 10.0.0.12 port 51525 ssh2
+Dec 15 00:05:01 web01 sshd[44298]: Accepted password for alice from 10.0.0.12 port 50155 ssh2
+Dec 15 00:05:02 web01 sshd[44298]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 00:17:00 web01 CRON[25806]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 00:17:01 web01 CRON[48874]: pam_unix(cron:session): session closed for user root
+Dec 15 00:37:26 web01 sshd[4527]: Accepted publickey for deploy from 10.0.0.40 port 46456 ssh2: ED25519 SHA256:73cbc7fd3252b97648f0e6421ac66dea
+Dec 15 00:37:27 web01 sshd[4527]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 01:17:00 web01 CRON[27455]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 01:17:01 web01 CRON[6938]: pam_unix(cron:session): session closed for user root
+Dec 15 01:26:00 web01 sshd[22081]: Failed password for deploy from 10.0.0.40 port 59659 ssh2
+Dec 15 01:26:06 web01 sshd[22081]: Accepted password for deploy from 10.0.0.40 port 61014 ssh2
+Dec 15 01:26:07 web01 sshd[22081]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 01:33:36 web01 sshd[58746]: Accepted publickey for deploy from 10.0.0.40 port 64283 ssh2: ED25519 SHA256:a24898ef0e531c1727d311e8f8a82a8d
+Dec 15 01:33:37 web01 sshd[58746]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 01:40:07 web01 sshd[37019]: Accepted publickey for alice from 10.0.0.12 port 58199 ssh2: ED25519 SHA256:d932b2314eab219aa5504f71b9fe9f2d
+Dec 15 01:40:08 web01 sshd[37019]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 01:54:08 web01 sshd[20745]: Accepted publickey for alice from 10.0.0.12 port 63494 ssh2: ED25519 SHA256:54117a0e88f3ae915b0c383c36646367
+Dec 15 01:54:09 web01 sshd[20745]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 01:57:05 web01 sshd[6845]: Accepted publickey for alice from 10.0.0.12 port 52258 ssh2: ED25519 SHA256:6bf5f8f79f882ba76fa0a125cd07f753
+Dec 15 01:57:06 web01 sshd[6845]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 02:08:40 web01 sshd[9551]: Accepted publickey for deploy from 10.0.0.40 port 50356 ssh2: ED25519 SHA256:70806354311e18c91413b58cd1ea37fc
+Dec 15 02:08:41 web01 sshd[9551]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 02:15:15 web01 sshd[2786]: Accepted publickey for deploy from 10.0.0.40 port 57321 ssh2: ED25519 SHA256:cd05f91609d653fafaa4876465f73e39
+Dec 15 02:15:16 web01 sshd[2786]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 02:17:00 web01 CRON[14080]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 02:17:01 web01 CRON[54216]: pam_unix(cron:session): session closed for user root
+Dec 15 02:17:30 web01 sshd[44037]: Accepted publickey for alice from 10.0.0.12 port 53836 ssh2: ED25519 SHA256:ec51517e927fa5fd866d0e659f18cd80
+Dec 15 02:17:31 web01 sshd[44037]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 03:07:22 web01 sshd[53563]: Accepted publickey for deploy from 10.0.0.40 port 49207 ssh2: ED25519 SHA256:bb3f956726b9b05e41b5ecbf7bff8ae1
+Dec 15 03:07:23 web01 sshd[53563]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 03:12:03 web01 sshd[36128]: Failed password for root from 203.0.113.45 port 52570 ssh2
+Dec 15 03:12:07 web01 sshd[14612]: Failed password for root from 203.0.113.45 port 57202 ssh2
+Dec 15 03:12:09 web01 sshd[41174]: Failed password for root from 203.0.113.45 port 60278 ssh2
+Dec 15 03:12:12 web01 sshd[30681]: Failed password for root from 203.0.113.45 port 63460 ssh2
+Dec 15 03:12:15 web01 sshd[26655]: Failed password for root from 203.0.113.45 port 52404 ssh2
+Dec 15 03:12:18 web01 sshd[12700]: Failed password for root from 203.0.113.45 port 42498 ssh2
+Dec 15 03:12:20 web01 sshd[9471]: Failed password for root from 203.0.113.45 port 48246 ssh2
+Dec 15 03:12:23 web01 sshd[18737]: Failed password for root from 203.0.113.45 port 63338 ssh2
+Dec 15 03:12:26 web01 sshd[7946]: Failed password for root from 203.0.113.45 port 43290 ssh2
+Dec 15 03:12:29 web01 sshd[9569]: Failed password for root from 203.0.113.45 port 51403 ssh2
+Dec 15 03:12:32 web01 sshd[9455]: Failed password for root from 203.0.113.45 port 56764 ssh2
+Dec 15 03:12:34 web01 sshd[11008]: Failed password for root from 203.0.113.45 port 56524 ssh2
+Dec 15 03:12:37 web01 sshd[23736]: Failed password for root from 203.0.113.45 port 61918 ssh2
+Dec 15 03:12:39 web01 sshd[2147]: Failed password for root from 203.0.113.45 port 49926 ssh2
+Dec 15 03:12:41 web01 sshd[48596]: Failed password for root from 203.0.113.45 port 52717 ssh2
+Dec 15 03:12:44 web01 sshd[31001]: Failed password for root from 203.0.113.45 port 41000 ssh2
+Dec 15 03:12:46 web01 sshd[38407]: Failed password for root from 203.0.113.45 port 47681 ssh2
+Dec 15 03:12:49 web01 sshd[16175]: Failed password for root from 203.0.113.45 port 62948 ssh2
+Dec 15 03:12:51 web01 sshd[2787]: Failed password for root from 203.0.113.45 port 64093 ssh2
+Dec 15 03:12:55 web01 sshd[4631]: Failed password for root from 203.0.113.45 port 60360 ssh2
+Dec 15 03:12:59 web01 sshd[39292]: Failed password for root from 203.0.113.45 port 57109 ssh2
+Dec 15 03:13:02 web01 sshd[38511]: Failed password for root from 203.0.113.45 port 62778 ssh2
+Dec 15 03:13:06 web01 sshd[51780]: Failed password for root from 203.0.113.45 port 45054 ssh2
+Dec 15 03:13:09 web01 sshd[23503]: Failed password for root from 203.0.113.45 port 48099 ssh2
+Dec 15 03:13:11 web01 sshd[47581]: Failed password for root from 203.0.113.45 port 49944 ssh2
+Dec 15 03:13:15 web01 sshd[21177]: Failed password for root from 203.0.113.45 port 60025 ssh2
+Dec 15 03:13:17 web01 sshd[50885]: Failed password for root from 203.0.113.45 port 51091 ssh2
+Dec 15 03:13:21 web01 sshd[3077]: Failed password for root from 203.0.113.45 port 57448 ssh2
+Dec 15 03:13:24 web01 sshd[57810]: Failed password for root from 203.0.113.45 port 52960 ssh2
+Dec 15 03:13:27 web01 sshd[29648]: Failed password for root from 203.0.113.45 port 53872 ssh2
+Dec 15 03:13:30 web01 sshd[30309]: Failed password for root from 203.0.113.45 port 60741 ssh2
+Dec 15 03:13:32 web01 sshd[1281]: Failed password for root from 203.0.113.45 port 63149 ssh2
+Dec 15 03:13:35 web01 sshd[13030]: Failed password for root from 203.0.113.45 port 53198 ssh2
+Dec 15 03:13:37 web01 sshd[39945]: Failed password for root from 203.0.113.45 port 59277 ssh2
+Dec 15 03:13:39 web01 sshd[30569]: Failed password for root from 203.0.113.45 port 45793 ssh2
+Dec 15 03:13:41 web01 sshd[36090]: Failed password for root from 203.0.113.45 port 60907 ssh2
+Dec 15 03:13:43 web01 sshd[29728]: Failed password for root from 203.0.113.45 port 40903 ssh2
+Dec 15 03:13:46 web01 sshd[38235]: Failed password for root from 203.0.113.45 port 47292 ssh2
+Dec 15 03:13:49 web01 sshd[26777]: Failed password for root from 203.0.113.45 port 43617 ssh2
+Dec 15 03:13:51 web01 sshd[51186]: Failed password for root from 203.0.113.45 port 40439 ssh2
+Dec 15 03:13:53 web01 sshd[52066]: Connection closed by authenticating user root 203.0.113.45 port 47615 [preauth]
+Dec 15 03:17:00 web01 CRON[13127]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 03:17:01 web01 CRON[47969]: pam_unix(cron:session): session closed for user root
+Dec 15 03:44:55 web01 sshd[39008]: Accepted publickey for bob from 10.0.0.15 port 62054 ssh2: ED25519 SHA256:c534272e817d8a78270cf21df34407f8
+Dec 15 03:44:56 web01 sshd[39008]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 04:17:00 web01 CRON[55556]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 04:17:01 web01 CRON[24616]: pam_unix(cron:session): session closed for user root
+Dec 15 04:56:43 web01 sshd[11735]: Accepted publickey for bob from 10.0.0.15 port 48693 ssh2: ED25519 SHA256:11ef9cb556bd43df7bfb015f62ec9678
+Dec 15 04:56:44 web01 sshd[11735]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 05:16:06 web01 sshd[3117]: Failed password for bob from 10.0.0.15 port 47473 ssh2
+Dec 15 05:16:21 web01 sshd[3117]: Accepted password for bob from 10.0.0.15 port 60342 ssh2
+Dec 15 05:16:22 web01 sshd[3117]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 05:17:00 web01 CRON[47750]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 05:17:01 web01 CRON[15192]: pam_unix(cron:session): session closed for user root
+Dec 15 05:23:36 web01 sshd[10744]: Accepted publickey for alice from 10.0.0.12 port 42632 ssh2: ED25519 SHA256:bba0cbd5a638c325df8ce433ea4adfc4
+Dec 15 05:23:37 web01 sshd[10744]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 06:09:42 web01 sudo[40410]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 06:17:00 web01 CRON[46968]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:17:01 web01 CRON[35754]: pam_unix(cron:session): session closed for user root
+Dec 15 06:19:30 web01 sshd[32008]: Failed password for bob from 10.0.0.15 port 62107 ssh2
+Dec 15 06:19:35 web01 sshd[32008]: Accepted password for bob from 10.0.0.15 port 46210 ssh2
+Dec 15 06:19:36 web01 sshd[32008]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 06:34:57 web01 sshd[41068]: Accepted publickey for alice from 10.0.0.12 port 57316 ssh2: ED25519 SHA256:0ce941cca9a29c4cc67b74e22f5b55d5
+Dec 15 06:34:58 web01 sshd[41068]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 06:53:02 web01 sshd[28856]: Failed password for alice from 10.0.0.12 port 58044 ssh2
+Dec 15 06:53:15 web01 sshd[28856]: Accepted password for alice from 10.0.0.12 port 57137 ssh2
+Dec 15 06:53:16 web01 sshd[28856]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 07:04:10 web01 sshd[49795]: Failed password for bob from 10.0.0.15 port 42216 ssh2
+Dec 15 07:04:23 web01 sshd[49795]: Accepted password for bob from 10.0.0.15 port 61670 ssh2
+Dec 15 07:04:24 web01 sshd[49795]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 07:17:00 web01 CRON[44379]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 07:17:01 web01 CRON[4721]: pam_unix(cron:session): session closed for user root
+Dec 15 07:27:22 web01 sshd[51046]: Accepted publickey for alice from 10.0.0.12 port 44757 ssh2: ED25519 SHA256:26e252b729c1fcf3b2fefd09b4588ab0
+Dec 15 07:27:23 web01 sshd[51046]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 07:51:32 web01 sshd[41524]: Accepted publickey for bob from 10.0.0.15 port 59663 ssh2: ED25519 SHA256:cdea15e244cb373178e97e8ae0bd6d10
+Dec 15 07:51:33 web01 sshd[41524]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 08:05:06 web01 sshd[28386]: Accepted publickey for alice from 10.0.0.12 port 42635 ssh2: ED25519 SHA256:2fa10751805f567c3937a5b4f4e88aad
+Dec 15 08:05:07 web01 sshd[28386]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 08:06:45 web01 sshd[50271]: Accepted publickey for alice from 10.0.0.12 port 63293 ssh2: ED25519 SHA256:7601648a70ced408cc99eb12a1f3ab06
+Dec 15 08:06:46 web01 sshd[50271]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 08:16:48 web01 sshd[29221]: Accepted publickey for alice from 10.0.0.12 port 53621 ssh2: ED25519 SHA256:762fe5758d359604d9fbe780540b63b0
+Dec 15 08:16:49 web01 sshd[29221]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 08:17:00 web01 CRON[48451]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 08:17:01 web01 CRON[16887]: pam_unix(cron:session): session closed for user root
+Dec 15 08:37:06 web01 sshd[50977]: Accepted publickey for bob from 10.0.0.15 port 63211 ssh2: ED25519 SHA256:00bc9d0cb1ac56a275f53e2a15f909cc
+Dec 15 08:37:07 web01 sshd[50977]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 09:12:24 web01 sshd[37229]: Accepted publickey for bob from 10.0.0.15 port 63311 ssh2: ED25519 SHA256:649866e05570b28ed7b9ba35fdc95e56
+Dec 15 09:12:25 web01 sshd[37229]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 09:12:47 web01 sshd[55625]: Accepted publickey for deploy from 10.0.0.40 port 58171 ssh2: ED25519 SHA256:9b3c8f0059667df96d53855d2663ba17
+Dec 15 09:12:48 web01 sshd[55625]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 09:17:00 web01 CRON[7581]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 09:17:01 web01 CRON[20401]: pam_unix(cron:session): session closed for user root
+Dec 15 09:35:58 web01 sshd[40384]: Accepted publickey for deploy from 10.0.0.40 port 46275 ssh2: ED25519 SHA256:9cf8d97f6451fadd7bebc77422d99277
+Dec 15 09:35:59 web01 sshd[40384]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 09:56:25 web01 sshd[24652]: Accepted publickey for alice from 10.0.0.12 port 40907 ssh2: ED25519 SHA256:add98128ceff6e89efe6900a000a1de2
+Dec 15 09:56:26 web01 sshd[24652]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 10:01:12 web01 sshd[6622]: Accepted publickey for bob from 10.0.0.15 port 59470 ssh2: ED25519 SHA256:23b8ef17ff195e1b63859e99e885b64f
+Dec 15 10:01:13 web01 sshd[6622]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 10:17:00 web01 CRON[37434]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 10:17:01 web01 CRON[21770]: pam_unix(cron:session): session closed for user root
+Dec 15 11:17:00 web01 CRON[19766]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 11:17:01 web01 CRON[22247]: pam_unix(cron:session): session closed for user root
+Dec 15 11:42:03 web01 sshd[6399]: Accepted publickey for bob from 10.0.0.15 port 60142 ssh2: ED25519 SHA256:f4d932fd82d87cbd8fbf076972b5ac20
+Dec 15 11:42:04 web01 sshd[6399]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 11:42:06 web01 sshd[42474]: Accepted publickey for deploy from 10.0.0.40 port 63250 ssh2: ED25519 SHA256:d3c9d05b5de5d0107d969458e099e4df
+Dec 15 11:42:07 web01 sshd[42474]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 12:17:00 web01 CRON[58379]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 12:17:01 web01 CRON[20061]: pam_unix(cron:session): session closed for user root
+Dec 15 12:40:26 web01 sshd[46823]: Accepted publickey for deploy from 10.0.0.40 port 53217 ssh2: ED25519 SHA256:4f93de30ccd1118fbccfb637cd367ad1
+Dec 15 12:40:27 web01 sshd[46823]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 12:50:17 web01 sshd[48767]: Accepted publickey for deploy from 10.0.0.40 port 58644 ssh2: ED25519 SHA256:111908394303f92241dd9a9fa508c8e8
+Dec 15 12:50:18 web01 sshd[48767]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 12:51:30 web01 sshd[2168]: Accepted publickey for deploy from 10.0.0.40 port 55103 ssh2: ED25519 SHA256:cbb452ae2bd4e7abf522dfdc3f12cc0c
+Dec 15 12:51:31 web01 sshd[2168]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 13:06:05 web01 sshd[42607]: Accepted publickey for bob from 10.0.0.15 port 50080 ssh2: ED25519 SHA256:34775758b2767375fe03e76f643cb56d
+Dec 15 13:06:06 web01 sshd[42607]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 13:08:08 web01 sshd[2619]: Accepted publickey for bob from 10.0.0.15 port 50832 ssh2: ED25519 SHA256:1a7e67c337514178b2d9e691e9dfa233
+Dec 15 13:08:09 web01 sshd[2619]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 13:17:00 web01 CRON[3837]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 13:17:01 web01 CRON[17684]: pam_unix(cron:session): session closed for user root
+Dec 15 13:17:04 web01 sshd[57611]: Failed password for deploy from 10.0.0.40 port 60814 ssh2
+Dec 15 13:17:13 web01 sshd[57611]: Accepted password for deploy from 10.0.0.40 port 42141 ssh2
+Dec 15 13:17:14 web01 sshd[57611]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 13:19:12 web01 sshd[35948]: Accepted publickey for deploy from 10.0.0.40 port 63982 ssh2: ED25519 SHA256:5531ae6dd30a286ec6737b8b2a6a7b5f
+Dec 15 13:19:13 web01 sshd[35948]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 13:40:35 web01 sudo[34908]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 13:51:05 web01 sshd[23760]: Failed password for bob from 10.0.0.15 port 51548 ssh2
+Dec 15 13:51:18 web01 sshd[23760]: Accepted password for bob from 10.0.0.15 port 62179 ssh2
+Dec 15 13:51:19 web01 sshd[23760]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 14:17:00 web01 CRON[28555]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 14:17:01 web01 CRON[22010]: pam_unix(cron:session): session closed for user root
+Dec 15 14:40:03 web01 sshd[39036]: Invalid user postgres from 198.51.100.23 port 54932
+Dec 15 14:40:03 web01 sshd[39036]: Failed password for invalid user postgres from 198.51.100.23 port 49251 ssh2
+Dec 15 14:40:08 web01 sshd[35166]: Invalid user oracle from 198.51.100.23 port 62303
+Dec 15 14:40:08 web01 sshd[35166]: Failed password for invalid user oracle from 198.51.100.23 port 40867 ssh2
+Dec 15 14:40:12 web01 sshd[45059]: Invalid user git from 198.51.100.23 port 55113
+Dec 15 14:40:12 web01 sshd[45059]: Failed password for invalid user git from 198.51.100.23 port 53237 ssh2
+Dec 15 14:40:16 web01 sshd[3342]: Invalid user ftpuser from 198.51.100.23 port 47690
+Dec 15 14:40:16 web01 sshd[3342]: Failed password for invalid user ftpuser from 198.51.100.23 port 60535 ssh2
+Dec 15 14:40:21 web01 sshd[42719]: Invalid user guest from 198.51.100.23 port 63963
+Dec 15 14:40:21 web01 sshd[42719]: Failed password for invalid user guest from 198.51.100.23 port 57787 ssh2
+Dec 15 14:40:23 web01 sshd[20496]: Invalid user postgres from 198.51.100.23 port 58869
+Dec 15 14:40:23 web01 sshd[20496]: Failed password for invalid user postgres from 198.51.100.23 port 45358 ssh2
+Dec 15 14:40:28 web01 sshd[57345]: Invalid user pi from 198.51.100.23 port 50094
+Dec 15 14:40:28 web01 sshd[57345]: Failed password for invalid user pi from 198.51.100.23 port 52984 ssh2
+Dec 15 14:40:31 web01 sshd[37211]: Invalid user ftpuser from 198.51.100.23 port 57275
+Dec 15 14:40:31 web01 sshd[37211]: Failed password for invalid user ftpuser from 198.51.100.23 port 53654 ssh2
+Dec 15 14:40:35 web01 sshd[23280]: Invalid user oracle from 198.51.100.23 port 62336
+Dec 15 14:40:35 web01 sshd[23280]: Failed password for invalid user oracle from 198.51.100.23 port 43579 ssh2
+Dec 15 14:40:40 web01 sshd[26561]: Invalid user ftpuser from 198.51.100.23 port 51253
+Dec 15 14:40:40 web01 sshd[26561]: Failed password for invalid user ftpuser from 198.51.100.23 port 43473 ssh2
+Dec 15 14:40:44 web01 sshd[17100]: Invalid user pi from 198.51.100.23 port 47451
+Dec 15 14:40:44 web01 sshd[17100]: Failed password for invalid user pi from 198.51.100.23 port 52084 ssh2
+Dec 15 14:40:47 web01 sshd[15341]: Invalid user guest from 198.51.100.23 port 50856
+Dec 15 14:40:47 web01 sshd[15341]: Failed password for invalid user guest from 198.51.100.23 port 43523 ssh2
+Dec 15 14:40:51 web01 sshd[42246]: Invalid user test from 198.51.100.23 port 41100
+Dec 15 14:40:51 web01 sshd[42246]: Failed password for invalid user test from 198.51.100.23 port 58339 ssh2
+Dec 15 14:40:55 web01 sshd[46247]: Invalid user ubuntu from 198.51.100.23 port 62928
+Dec 15 14:40:55 web01 sshd[46247]: Failed password for invalid user ubuntu from 198.51.100.23 port 47542 ssh2
+Dec 15 14:40:58 web01 sshd[39259]: Invalid user user from 198.51.100.23 port 61357
+Dec 15 14:40:58 web01 sshd[39259]: Failed password for invalid user user from 198.51.100.23 port 53487 ssh2
+Dec 15 14:41:02 web01 sshd[58123]: Invalid user test from 198.51.100.23 port 41151
+Dec 15 14:41:02 web01 sshd[58123]: Failed password for invalid user test from 198.51.100.23 port 40558 ssh2
+Dec 15 14:41:04 web01 sshd[38286]: Invalid user ubuntu from 198.51.100.23 port 63882
+Dec 15 14:41:04 web01 sshd[38286]: Failed password for invalid user ubuntu from 198.51.100.23 port 40360 ssh2
+Dec 15 14:41:07 web01 sshd[35207]: Invalid user guest from 198.51.100.23 port 60393
+Dec 15 14:41:07 web01 sshd[35207]: Failed password for invalid user guest from 198.51.100.23 port 41652 ssh2
+Dec 15 14:41:10 web01 sshd[22303]: Invalid user pi from 198.51.100.23 port 56414
+Dec 15 14:41:10 web01 sshd[22303]: Failed password for invalid user pi from 198.51.100.23 port 44337 ssh2
+Dec 15 14:41:13 web01 sshd[36263]: Invalid user pi from 198.51.100.23 port 48892
+Dec 15 14:41:13 web01 sshd[36263]: Failed password for invalid user pi from 198.51.100.23 port 50246 ssh2
+Dec 15 14:41:17 web01 sshd[17812]: Invalid user guest from 198.51.100.23 port 43437
+Dec 15 14:41:17 web01 sshd[17812]: Failed password for invalid user guest from 198.51.100.23 port 54520 ssh2
+Dec 15 14:41:20 web01 sshd[3110]: Invalid user admin from 198.51.100.23 port 46650
+Dec 15 14:41:20 web01 sshd[3110]: Failed password for invalid user admin from 198.51.100.23 port 64803 ssh2
+Dec 15 14:41:24 web01 sshd[6558]: Invalid user postgres from 198.51.100.23 port 61929
+Dec 15 14:41:24 web01 sshd[6558]: Failed password for invalid user postgres from 198.51.100.23 port 44135 ssh2
+Dec 15 14:41:26 web01 sshd[7340]: Invalid user oracle from 198.51.100.23 port 57353
+Dec 15 14:41:26 web01 sshd[7340]: Failed password for invalid user oracle from 198.51.100.23 port 44604 ssh2
+Dec 15 14:41:29 web01 sshd[50446]: Invalid user postgres from 198.51.100.23 port 42495
+Dec 15 14:41:29 web01 sshd[50446]: Failed password for invalid user postgres from 198.51.100.23 port 45501 ssh2
+Dec 15 14:41:33 web01 sshd[27794]: Invalid user pi from 198.51.100.23 port 48233
+Dec 15 14:41:33 web01 sshd[27794]: Failed password for invalid user pi from 198.51.100.23 port 54069 ssh2
+Dec 15 14:41:35 web01 sshd[58083]: Invalid user ubuntu from 198.51.100.23 port 49034
+Dec 15 14:41:35 web01 sshd[58083]: Failed password for invalid user ubuntu from 198.51.100.23 port 56329 ssh2
+Dec 15 14:41:38 web01 sshd[46134]: Invalid user postgres from 198.51.100.23 port 52434
+Dec 15 14:41:38 web01 sshd[46134]: Failed password for invalid user postgres from 198.51.100.23 port 43845 ssh2
+Dec 15 14:41:42 web01 sshd[17889]: Invalid user pi from 198.51.100.23 port 45974
+Dec 15 14:41:42 web01 sshd[17889]: Failed password for invalid user pi from 198.51.100.23 port 50354 ssh2
+Dec 15 14:41:46 web01 sshd[33491]: Invalid user git from 198.51.100.23 port 54978
+Dec 15 14:41:46 web01 sshd[33491]: Failed password for invalid user git from 198.51.100.23 port 44230 ssh2
+Dec 15 14:41:49 web01 sshd[19395]: Failed password for deploy from 198.51.100.23 port 54375 ssh2
+Dec 15 14:41:53 web01 sshd[38142]: Failed password for deploy from 198.51.100.23 port 44311 ssh2
+Dec 15 14:41:57 web01 sshd[34692]: Accepted password for deploy from 198.51.100.23 port 49400 ssh2
+Dec 15 14:41:58 web01 sshd[34692]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 14:47:00 web01 sshd[53768]: Accepted publickey for deploy from 10.0.0.40 port 64652 ssh2: ED25519 SHA256:6d20bd39b0f2badc066a2d5250151c6d
+Dec 15 14:47:01 web01 sshd[53768]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 15:17:00 web01 CRON[23302]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 15:17:01 web01 CRON[46138]: pam_unix(cron:session): session closed for user root
+Dec 15 15:28:43 web01 sshd[2335]: Accepted publickey for bob from 10.0.0.15 port 57135 ssh2: ED25519 SHA256:1ab310104e327d5dc1a11dff8bf2b90f
+Dec 15 15:28:44 web01 sshd[2335]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 15:35:26 web01 sudo[33565]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 16:01:06 web01 sudo[5827]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 16:01:20 web01 sshd[59449]: Accepted publickey for bob from 10.0.0.15 port 60858 ssh2: ED25519 SHA256:d202751c9fa88bba24e1ba2d61553c85
+Dec 15 16:01:21 web01 sshd[59449]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 16:17:00 web01 CRON[6825]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 16:17:01 web01 CRON[43090]: pam_unix(cron:session): session closed for user root
+Dec 15 16:39:32 web01 sshd[33041]: Accepted publickey for deploy from 10.0.0.40 port 40683 ssh2: ED25519 SHA256:298e1f9e315baf27ca6cff022cde9d66
+Dec 15 16:39:33 web01 sshd[33041]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 16:43:32 web01 sshd[6866]: Accepted publickey for alice from 10.0.0.12 port 62070 ssh2: ED25519 SHA256:bed86e625cf909dbc59532ecdb65c140
+Dec 15 16:43:33 web01 sshd[6866]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 17:17:00 web01 CRON[59994]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 17:17:01 web01 CRON[36456]: pam_unix(cron:session): session closed for user root
+Dec 15 17:42:08 web01 sshd[20620]: Accepted publickey for bob from 10.0.0.15 port 61765 ssh2: ED25519 SHA256:9a53727ec18ee075034ccac85289ab25
+Dec 15 17:42:09 web01 sshd[20620]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 18:09:20 web01 sudo[43166]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 18:17:00 web01 CRON[50712]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 18:17:01 web01 CRON[39594]: pam_unix(cron:session): session closed for user root
+Dec 15 18:21:36 web01 sshd[57284]: Accepted publickey for alice from 10.0.0.12 port 46407 ssh2: ED25519 SHA256:aac04cfd1d1a63b571be74bca3b5c6c4
+Dec 15 18:21:37 web01 sshd[57284]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 19:17:00 web01 CRON[18616]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 19:17:01 web01 CRON[36124]: pam_unix(cron:session): session closed for user root
+Dec 15 19:39:23 web01 sshd[4879]: Accepted publickey for alice from 10.0.0.12 port 43770 ssh2: ED25519 SHA256:65f3c0faf9348b5ca6ebf672d85abb88
+Dec 15 19:39:24 web01 sshd[4879]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 19:53:01 web01 sshd[21115]: Accepted publickey for bob from 10.0.0.15 port 53185 ssh2: ED25519 SHA256:ead13c41399fcfd65bd36272dfbe3b62
+Dec 15 19:53:02 web01 sshd[21115]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 20:01:35 web01 sshd[11450]: Accepted publickey for alice from 10.0.0.12 port 53260 ssh2: ED25519 SHA256:ec49f3903edb1a95987c63cf93d56de2
+Dec 15 20:01:36 web01 sshd[11450]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 20:09:44 web01 sshd[4461]: Failed password for admin from 192.0.2.77 port 60964 ssh2
+Dec 15 20:17:00 web01 CRON[19054]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 20:17:01 web01 CRON[3263]: pam_unix(cron:session): session closed for user root
+Dec 15 20:19:54 web01 sshd[21583]: Failed password for admin from 192.0.2.77 port 55898 ssh2
+Dec 15 20:28:04 web01 sshd[35213]: Accepted publickey for bob from 10.0.0.15 port 45109 ssh2: ED25519 SHA256:d86e01e001cc899beb28e3b1b084410f
+Dec 15 20:28:05 web01 sshd[35213]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 20:30:24 web01 sshd[18511]: Failed password for admin from 192.0.2.77 port 57937 ssh2
+Dec 15 20:38:27 web01 sudo[23518]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 20:40:38 web01 sshd[50638]: Failed password for admin from 192.0.2.77 port 50158 ssh2
+Dec 15 20:42:17 web01 sshd[53313]: Accepted publickey for deploy from 10.0.0.40 port 60014 ssh2: ED25519 SHA256:ca5976a69275bab26ea29bd05566488c
+Dec 15 20:42:18 web01 sshd[53313]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 20:51:19 web01 sshd[51557]: Failed password for admin from 192.0.2.77 port 45543 ssh2
+Dec 15 21:02:01 web01 sshd[18654]: Failed password for admin from 192.0.2.77 port 52414 ssh2
+Dec 15 21:12:31 web01 sshd[48130]: Failed password for admin from 192.0.2.77 port 46057 ssh2
+Dec 15 21:15:14 web01 sshd[33418]: Accepted publickey for deploy from 10.0.0.40 port 40804 ssh2: ED25519 SHA256:8ad5f5117cd2861285b568b4ce13c2e4
+Dec 15 21:15:15 web01 sshd[33418]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 21:16:46 web01 sudo[13425]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 21:17:00 web01 CRON[58369]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 21:17:01 web01 CRON[22142]: pam_unix(cron:session): session closed for user root
+Dec 15 21:23:10 web01 sshd[22907]: Failed password for admin from 192.0.2.77 port 47924 ssh2
+Dec 15 21:32:52 web01 sshd[22127]: Failed password for admin from 192.0.2.77 port 57533 ssh2
+Dec 15 21:43:05 web01 sshd[50312]: Failed password for admin from 192.0.2.77 port 52171 ssh2
+Dec 15 21:52:59 web01 sshd[16208]: Failed password for admin from 192.0.2.77 port 60988 ssh2
+Dec 15 22:00:45 web01 sshd[45516]: Accepted publickey for bob from 10.0.0.15 port 48678 ssh2: ED25519 SHA256:113a972f8c39d6bb337385edcdd25aa1
+Dec 15 22:00:46 web01 sshd[45516]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 22:03:02 web01 sshd[41992]: Failed password for admin from 192.0.2.77 port 55715 ssh2
+Dec 15 22:17:00 web01 CRON[59036]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 22:17:01 web01 CRON[55581]: pam_unix(cron:session): session closed for user root
+Dec 15 22:31:30 web01 sshd[35435]: Accepted publickey for deploy from 10.0.0.40 port 41437 ssh2: ED25519 SHA256:a725f23cf666c60f684ff42b127e2cc8
+Dec 15 22:31:31 web01 sshd[35435]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 22:45:06 web01 sshd[13748]: Accepted publickey for deploy from 10.0.0.40 port 45213 ssh2: ED25519 SHA256:b29983bc9f39d060781e271eb7c8cf35
+Dec 15 22:45:07 web01 sshd[13748]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 22:56:43 web01 sshd[20612]: Accepted publickey for alice from 10.0.0.12 port 46348 ssh2: ED25519 SHA256:1b463d1932648cd6af2b4fdb282c1ac0
+Dec 15 22:56:44 web01 sshd[20612]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec 15 22:56:46 web01 sshd[52918]: Failed password for bob from 10.0.0.15 port 45567 ssh2
+Dec 15 22:56:50 web01 sshd[52918]: Accepted password for bob from 10.0.0.15 port 63519 ssh2
+Dec 15 22:56:51 web01 sshd[52918]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 23:17:00 web01 CRON[4270]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 23:17:01 web01 CRON[10163]: pam_unix(cron:session): session closed for user root
+Dec 15 23:26:52 web01 sshd[1007]: Failed password for bob from 10.0.0.15 port 60139 ssh2
+Dec 15 23:27:01 web01 sshd[1007]: Accepted password for bob from 10.0.0.15 port 63625 ssh2
+Dec 15 23:27:02 web01 sshd[1007]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec 15 23:27:20 web01 sshd[45013]: Failed password for deploy from 10.0.0.40 port 58364 ssh2
+Dec 15 23:27:30 web01 sshd[45013]: Accepted password for deploy from 10.0.0.40 port 49707 ssh2
+Dec 15 23:27:31 web01 sshd[45013]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 15 23:58:46 web01 sudo[2377]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
